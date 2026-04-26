@@ -1,7 +1,9 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: axios.get(`${import.meta.env.VITE_API_URL}/api/expenses`)
+  baseURL: import.meta.env.VITE_API_URL
+    ? `${import.meta.env.VITE_API_URL}/api`
+    : 'http://localhost:5000/api',
 });
 
 // Attach JWT from localStorage on every request

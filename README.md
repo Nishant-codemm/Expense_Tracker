@@ -133,7 +133,7 @@ VITE_API_URL=http://localhost:5000
   - `MONGO_URI`
   - `JWT_SECRET`
   - `CLIENT_ORIGIN=https://your-frontend-url`
-
+Updated V2
 ## Common issues
 - `401 Unauthorized` on login: make sure the deployed backend has a user created and the correct credentials are used.
 - `404` on refresh or direct route access: configure your frontend host to rewrite all routes to `index.html`.
